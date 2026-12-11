@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "NeuroMem · Living Brain",
+    "description": "A pseudo-3D living brain for DSH memory: translucent cortical shell, six organ volumes, pulsing fiber tracts. Drag to orbit, scroll to zoom, click a node to inspect its reconsolidation traces."
+  }
+}

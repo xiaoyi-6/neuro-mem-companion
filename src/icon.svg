@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cloud1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#cfe8ff" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cloud2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8fd4ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4a86e8" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <!-- 云朵：三个交叠的圆拱 + 一条平底，边缘柔和，带一点记忆蓝的渐晕 -->
+  <path d="M14 44
+           A12 12 0 0 1 26 22
+           A14 14 0 0 1 50 26
+           A11 11 0 0 1 52 44
+           Z"
+        fill="url(#cloud2)" opacity="0.5"/>
+  <path d="M15 43
+           A11 11 0 0 1 26 23
+           A13 13 0 0 1 49 27
+           A10 10 0 0 1 50 43
+           Z"
+        fill="url(#cloud1)"/>
+  <!-- 云里三颗记忆节点，像脑图里的点，也像星 -->
+  <circle cx="28" cy="32" r="2.6" fill="#4a86e8"/>
+  <circle cx="38" cy="30" r="2.1" fill="#2aa88a"/>
+  <circle cx="34" cy="37" r="1.8" fill="#8f9bff"/>
+  <path d="M28 32 L38 30 L34 37 Z" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
+</svg>

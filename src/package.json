@@ -1,0 +1,36 @@
+{
+  "name": "@local/neuro-mem-companion",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "忆质（neuro-mem companion）：可安装的记忆云图插件——人格/道德浮动/二次备份默认关闭、宿主手动开启，自进化常驻。透明脑壳、六器官泡、纤维脉动、键鼠操作、只追加再巩固。",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "brain/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

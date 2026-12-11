@@ -1,0 +1,17 @@
+# 忆质（neuro-mem companion）安装补丁
+# 【忆质 · 伴生版】特别构建说明：
+# 1. 人格默认关闭 —— 宿主手动开启（对话要求或面板「能力开关」）才生效；
+# 2. 自进化（L2 性情 drift）始终开启，会记住宿主偏好与使用习惯；
+# 3. 二次备份默认关闭 —— 宿主开启后写 %USERPROFILE%\NeuroMemBackup；
+# 4. 道德浮动跟随人格开关，关闭时冻结为中立值，以宿主要求为主旨；
+# 5. 数据根默认 %USERPROFILE%\NeuroMem（不写死任何人的盘符）。
+- insert:
+    - id: neuro-mem-companion
+      name: '@local/neuro-mem-companion'
+      # 安装配置刻意留空：一切默认走上面的伴生版开关逻辑。
+      # 若宿主的 AI 想要开箱即有备份，可自行加：
+      #   mirrorRoot: 'D:\NeuroMemBackup'
+      #   seedFromCoreMemory: false
+      config: {}
+
+# reload-1796455388
